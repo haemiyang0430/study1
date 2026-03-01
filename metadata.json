@@ -1,0 +1,7 @@
+{
+  "name": "가디언 학습 비서 (Guardian Study Assistant)",
+  "description": "엄격한 관리와 확실한 보상을 제공하는 AI 밀착형 학습 비서. 10분 내 학습 시작을 강제하고 포인트 보상을 통해 학습 습관을 형성합니다.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
